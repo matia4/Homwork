@@ -22,7 +22,13 @@ int main() {
         cout << "MENU" << endl;
         cout << "Podaj numer czynnosci, ktora chcesz wykonac" << endl;
         cout << "0. Wyjscie" << endl;
+	cout << "2. CzyPierwsza" << endl;
         cin >> wyjscie;
+	if(wyjscie==2)
+	{
+		if(isPrime(b)) cout<<"Tak";
+		else cout<<"Nie";	
+	}
     } while(wyjscie != 0);
     return 0;
 }
