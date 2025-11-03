@@ -11,7 +11,7 @@ int factorial(int n) {
 }
 
 int main() {
-    int a, b, n;
+    int a, b;
     cout << "Podaj liczbe calkowita ";
     cin >> a >> b;
     int wyjscie;
@@ -25,9 +25,7 @@ int main() {
         cin >> wyjscie;
 	if(wyjscie==1)
 	{
-		cout<<"Podaj liczbe"<<endl;
-		cin>>n;
-		cout<<factorial(n);
+		cout<<factorial(a);
 	}
     } while(wyjscie != 0);
     return 0;
